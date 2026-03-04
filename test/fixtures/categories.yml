@@ -1,0 +1,17 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  salary: MyString
+  eventual_income: MyString
+  food: MyString
+  transport: MyString
+  leisure: MyString
+  item: one
+
+two:
+  salary: MyString
+  eventual_income: MyString
+  food: MyString
+  transport: MyString
+  leisure: MyString
+  item: two

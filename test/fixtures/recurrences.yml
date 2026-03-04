@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  frequency: MyString
+  day_of_month: 1
+  start_date: 2026-03-04
+  end_date: 2026-03-04
+  item: one
+
+two:
+  frequency: MyString
+  day_of_month: 1
+  start_date: 2026-03-04
+  end_date: 2026-03-04
+  item: two

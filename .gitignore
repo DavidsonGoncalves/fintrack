@@ -1,0 +1,104 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+############################
+# Ruby / Bundler
+############################
+*.gem
+*.rbc
+.bundle/
+vendor/bundle
+coverage/
+doc/
+pkg/
+tmp/
+
+############################
+# Rails
+############################
+log/*
+tmp/*
+tmp/pids/*
+tmp/cache/*
+tmp/sockets/*
+tmp/storage/*
+public/assets
+public/packs
+public/packs-test
+public/system
+storage/*
+byebug_history
+
+# Credentials
+config/master.key
+config/credentials/*.key
+
+############################
+# Database (SQLite)
+############################
+db/*.sqlite3
+db/*.sqlite3-journal
+db/*.sqlite3-wal
+db/*.sqlite3-shm
+db/*.db
+db/development.sqlite3
+db/test.sqlite3
+db/production.sqlite3
+
+############################
+# Node / Yarn / npm
+############################
+node_modules/
+yarn-error.log
+yarn-debug.log*
+npm-debug.log*
+.pnp.*
+.pnp.js
+
+############################
+# Environment variables
+############################
+.env
+.env.*
+!.env.example
+
+############################
+# IDE / Editor
+############################
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+
+############################
+# OS generated files
+############################
+.DS_Store
+Thumbs.db
+
+############################
+# Logs
+############################
+*.log
+
+############################
+# Spring
+############################
+spring.log
+
+############################
+# Uploaded files
+############################
+public/uploads
+
+############################
+# Docker
+############################
+docker-compose.override.yml
+
+############################
+# Testing
+############################
+/spec/examples.txt

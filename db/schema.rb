@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_03_05_000658) do
+ActiveRecord::Schema[8.1].define(version: 2026_03_05_013200) do
   create_table "accounts", force: :cascade do |t|
     t.float "balance"
     t.datetime "created_at", null: false
@@ -20,24 +20,20 @@ ActiveRecord::Schema[8.1].define(version: 2026_03_05_000658) do
 
   create_table "categories", force: :cascade do |t|
     t.datetime "created_at", null: false
-    t.string "eventual_income"
-    t.string "food"
-    t.integer "item_id", null: false
-    t.string "leisure"
-    t.string "salary"
-    t.string "transport"
+    t.string "name"
     t.datetime "updated_at", null: false
-    t.index ["item_id"], name: "index_categories_on_item_id"
   end
 
   create_table "items", force: :cascade do |t|
     t.integer "account_id", null: false
     t.float "amount"
+    t.integer "category_id", null: false
     t.datetime "created_at", null: false
     t.string "description"
     t.datetime "updated_at", null: false
     t.string "uuid"
     t.index ["account_id"], name: "index_items_on_account_id"
+    t.index ["category_id"], name: "index_items_on_category_id"
   end
 
   create_table "recurrences", force: :cascade do |t|
@@ -51,7 +47,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_03_05_000658) do
     t.index ["item_id"], name: "index_recurrences_on_item_id"
   end
 
-  add_foreign_key "categories", "items"
   add_foreign_key "items", "accounts"
+  add_foreign_key "items", "categories"
   add_foreign_key "recurrences", "items"
 end
